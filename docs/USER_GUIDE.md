@@ -122,13 +122,13 @@ Currently, the tool supports `text2image`, `image2image`, `edit`, `text2video`, 
 The supported model families are: z-image, krea, qwen-image, qwen-image-2.1, qwen-image-2.1-turbo, flux-2, flux-3, ltx, minimax, minimax-ref, and custom. `flux` remains accepted as an alias of `flux-2`.
 The models **actually** used in the basic settings are:
 
-| Mode / Model  | auto                                         | z-image                      | krea                    | qwen-image                      | qwen-image-2.1            | qwen-image-2.1-turbo            | flux-2                         | flux-3                  | ltx                                  | minimax                     | minimax-ref                  | custom                        |
-| ------------- | -------------------------------------------- | ---------------------------- | ----------------------- | ------------------------------- | ------------------------- | ------------------------------- | ------------------------------ | ----------------------- | ------------------------------------ | --------------------------- | ---------------------------- | ----------------------------- |
-| `text2image`  | z-image (`z_image_turbo_1.0_q6p.ckpt`)       | `z_image_turbo_1.0_q6p.ckpt` | `krea_2_turbo_q6p.ckpt` | `qwen_image_2512_bf16_q6p.ckpt` | `qwen_image_2.1_q6p.ckpt` | `qwen_image_2.1_turbo_q6p.ckpt` | `FLUX.2 [klein] 9B KV (6-bit)` | `flux_3_klein_f16.ckpt` | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
-| `image2image` | krea (`krea_2_turbo_q6p.ckpt`)               | `z_image_turbo_1.0_q6p.ckpt` | `krea_2_turbo_q6p.ckpt` | `qwen_image_edit_2511_q6p.ckpt` | —                         | —                               | `FLUX.2 [klein] 9B KV (6-bit)` | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
-| `edit`        | qwen-image (`qwen_image_edit_2509_q6p.ckpt`) | —                            | —                       | `qwen_image_edit_2511_q6p.ckpt` | `qwen_image_2.1_q6p.ckpt` | `qwen_image_2.1_turbo_q6p.ckpt` | `FLUX.2 [klein] 9B KV (6-bit)` | `flux_3_klein_f16.ckpt` | —                                    | —                           | —                            | — (via `custom_configs.json`) |
-| `text2video`  | ltx (`ltx_2.3_22b_distilled_1.1_q6p.ckpt`)   | —                            | —                       | —                               | —                         | —                               | —                              | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
-| `image2video` | ltx (`ltx_2.3_22b_distilled_1.1_q6p.ckpt`)   | —                            | —                       | —                               | —                         | —                               | —                              | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
+| Mode / Model  | auto                                       | z-image                      | krea                    | qwen-image                      | qwen-image-2.1            | qwen-image-2.1-turbo            | flux-2                         | flux-3                  | ltx                                  | minimax                     | minimax-ref                  | custom                        |
+| ------------- | ------------------------------------------ | ---------------------------- | ----------------------- | ------------------------------- | ------------------------- | ------------------------------- | ------------------------------ | ----------------------- | ------------------------------------ | --------------------------- | ---------------------------- | ----------------------------- |
+| `text2image`  | z-image (`z_image_turbo_1.0_q6p.ckpt`)     | `z_image_turbo_1.0_q6p.ckpt` | `krea_2_turbo_q6p.ckpt` | `qwen_image_2512_bf16_q6p.ckpt` | `qwen_image_2.1_q6p.ckpt` | `qwen_image_2.1_turbo_q6p.ckpt` | `FLUX.2 [klein] 9B KV (6-bit)` | `flux_3_klein_f16.ckpt` | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
+| `image2image` | krea (`krea_2_turbo_q6p.ckpt`)             | `z_image_turbo_1.0_q6p.ckpt` | `krea_2_turbo_q6p.ckpt` | `qwen_image_edit_2511_q6p.ckpt` | —                         | —                               | `FLUX.2 [klein] 9B KV (6-bit)` | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
+| `edit`        | flux-2 (`flux_2_klein_9b_kv_q6p.ckpt`)     | —                            | —                       | `qwen_image_edit_2511_q6p.ckpt` | `qwen_image_2.1_q6p.ckpt` | `qwen_image_2.1_turbo_q6p.ckpt` | `FLUX.2 [klein] 9B KV (6-bit)` | `flux_3_klein_f16.ckpt` | —                                    | —                           | —                            | — (via `custom_configs.json`) |
+| `text2video`  | ltx (`ltx_2.3_22b_distilled_1.1_q6p.ckpt`) | —                            | —                       | —                               | —                         | —                               | —                              | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
+| `image2video` | ltx (`ltx_2.3_22b_distilled_1.1_q6p.ckpt`) | —                            | —                       | —                               | —                         | —                               | —                              | —                       | `ltx_2.3_22b_distilled_1.1_q6p.ckpt` | `minimax_h3_fl2va_q6p.ckpt` | `minimax_h3_ref2va_q6p.ckpt` | — (via `custom_configs.json`) |
 
 👀 `minimax`/`minimax-ref` generate video at 24 fps with synchronized 32 kHz stereo audio (ltx: 25 fps). For `image2video`, `minimax` uses the canvas image as the first frame and the first enabled moodboard image as the last frame (max. 2 reference images); `minimax-ref` accepts up to 4 reference images via canvas + moodboard for subject/object/scene-guided generation.
 
@@ -189,7 +189,6 @@ The setup requires a certain amount of patience and concentration, and to be abl
 ✅ "name": "Z Image Turbo 1.0 (6-bit)", "file": "z_image_turbo_1.0_q6p.ckpt"  
 ✅ "name": "Krea 2 Turbo (6-bit)", "file": "krea_2_turbo_q6p.ckpt"  
 ✅ "name": "Qwen Image 2512 (BF16, 6-bit)", "file": "qwen_image_2512_bf16_q6p.ckpt"  
-✅ "name": "Qwen Image Edit 2509 (6-bit)", "file": "qwen_image_edit_2509_q6p.ckpt"  
 ✅ "name": "Qwen Image Edit 2511 (6-bit)", "file": "qwen_image_edit_2511_q6p.ckpt"  
 ✅ "name": "FLUX.2 [klein] 9B KV (6-bit)", "file": "flux_2_klein_9b_kv_q6p.ckpt"  
 ✅ "name": "FLUX.3 [klein] 5.6B (Exact)", "file": "flux_3_klein_f16.ckpt"  
@@ -203,7 +202,6 @@ The setup requires a certain amount of patience and concentration, and to be abl
 ### Additionally, you need the following LoRAs:
 
 ✅ "name": "Qwen Image 2512 Lightning 4-Step v1.0", "file": "qwen_image_2512_lightning_4_step_v1.0_lora_f16.ckpt"  
-✅ "name": "Qwen Image Edit 2509 Lightning 4-Step v1.0", "file": "qwen_image_edit_2509_lightning_4_step_v1.0_lora_f16.ckpt"  
 ✅ "name": "Qwen Image Edit 2511 Lightning 4-Step v1.0", "file": "qwen_image_edit_2511_lightning_4_step_v1.0_lora_f16.ckpt"  
 ✅ "name": "Qwen Image 2.1 Viggle Turbo v0.3 (6-step)", "file": "qwen_image_2.1_viggle_turbo_v0.3_6step_lora_r256_lora_f16.ckpt" (source: [Viggle/Qwen-Image-2.1-viggle-turbo](https://huggingface.co/Viggle/Qwen-Image-2.1-viggle-turbo/tree/main))  
 ✅ "name": "MiniMax H3 FL2V Turbo 4-Step v1.2 (768p)", "file": "minimax_h3_fl2v_turbo_4step_v1.2_768p_comfyui_bf16.safetensors" (source: [lightx2v/Minimax-h3-Turbo](https://huggingface.co/lightx2v/Minimax-h3-Turbo/tree/main))  
@@ -220,6 +218,12 @@ For testing, the easiest way is to activate the API server in the regular **Draw
 Default is `Port` **7859**; `Transport Layer Security`, `Response Compression`, and `Enable Model Browsing` should be **ENABLED**.
 
 ⚡️ If you want to use the **Draw Things** Backend permanently or outsource it to another machine, I recommend using the [Stand-alone gRPC Server](https://github.com/drawthingsai/draw-things-community/releases) instead of the regular **Draw Things** Client.
+
+[gRPC Manager, Queue Monitor, and Proxy](https://github.com/ceveyne/draw-things-community/releases) is a lightweight macOS menu bar app that starts, stops, and monitors the Draw Things gRPC server (gRPCServerCLI-macOS) — no Terminal required after initial setup.
+
+![grpc_manager_ui](images/grpc_manager_ui.webp)
+
+![grpc_monitor_queue_tools](images/grpc_monitor_queue_tools.webp)
 
 ### LM Studio LLMs:
 
@@ -296,13 +300,13 @@ Those of you who have lovingly maintained your own **Draw Things** configuration
 
 For the settings to take effect, you must use the following naming scheme (presets for `flux-2` keep the name `flux`, e.g. `edit.flux`):
 
-| Mode / Model  | auto               | z-image               | krea               | qwen-image               | qwen-image-2.1              | qwen-image-2.1-turbo              | flux-2             | flux-3               | ltx               | minimax               | minimax-ref               | custom               |
-| ------------- | ------------------ | --------------------- | ------------------ | ------------------------ | --------------------------- | --------------------------------- | ------------------ | -------------------- | ----------------- | --------------------- | ------------------------- | -------------------- |
-| `text2image`  | `text2image.auto`  | `text2image.z-image`  | `text2image.krea`  | `text2image.qwen-image`  | `text2image.qwen-image-2.1` | `text2image.qwen-image-2.1-turbo` | `text2image.flux`  | `text2image.flux-3`  | `text2image.ltx`  | —                     | —                         | `text2image.custom`  |
-| `image2image` | `image2image.auto` | `image2image.z-image` | `image2image.krea` | `image2image.qwen-image` | —                           | —                                 | `image2image.flux` | —                    | `image2image.ltx` | —                     | —                         | `image2image.custom` |
-| `edit`        | `edit.auto`        | —                     | —                  | `edit.qwen-image`        | `edit.qwen-image-2.1`       | `edit.qwen-image-2.1-turbo`       | `edit.flux`        | `edit.flux-3`        | —                 | —                     | —                         | `edit.custom`        |
-| `text2video`  | `text2video.auto`  | —                     | —                  | —                        | —                           | —                                 | —                  | —                    | `text2video.ltx`  | `text2video.minimax`  | `text2video.minimax-ref`  | `text2video.custom`  |
-| `image2video` | `image2video.auto` | —                     | —                  | —                        | —                           | —                                 | —                  | —                    | `image2video.ltx` | `image2video.minimax` | `image2video.minimax-ref` | `image2video.custom` |
+| Mode / Model  | auto               | z-image               | krea               | qwen-image               | qwen-image-2.1              | qwen-image-2.1-turbo              | flux-2             | flux-3              | ltx               | minimax               | minimax-ref               | custom               |
+| ------------- | ------------------ | --------------------- | ------------------ | ------------------------ | --------------------------- | --------------------------------- | ------------------ | ------------------- | ----------------- | --------------------- | ------------------------- | -------------------- |
+| `text2image`  | `text2image.auto`  | `text2image.z-image`  | `text2image.krea`  | `text2image.qwen-image`  | `text2image.qwen-image-2.1` | `text2image.qwen-image-2.1-turbo` | `text2image.flux`  | `text2image.flux-3` | `text2image.ltx`  | —                     | —                         | `text2image.custom`  |
+| `image2image` | `image2image.auto` | `image2image.z-image` | `image2image.krea` | `image2image.qwen-image` | —                           | —                                 | `image2image.flux` | —                   | `image2image.ltx` | —                     | —                         | `image2image.custom` |
+| `edit`        | `edit.auto`        | —                     | —                  | `edit.qwen-image`        | `edit.qwen-image-2.1`       | `edit.qwen-image-2.1-turbo`       | `edit.flux`        | `edit.flux-3`       | —                 | —                     | —                         | `edit.custom`        |
+| `text2video`  | `text2video.auto`  | —                     | —                  | —                        | —                           | —                                 | —                  | —                   | `text2video.ltx`  | `text2video.minimax`  | `text2video.minimax-ref`  | `text2video.custom`  |
+| `image2video` | `image2video.auto` | —                     | —                  | —                        | —                           | —                                 | —                  | —                   | `image2video.ltx` | `image2video.minimax` | `image2video.minimax-ref` | `image2video.custom` |
 
 ![custom_configs_draw_things(1)](<images/custom_configs_draw_things(1).jpeg>)
 
