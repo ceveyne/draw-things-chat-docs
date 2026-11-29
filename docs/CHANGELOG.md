@@ -9,7 +9,7 @@ Notable changes to this project will be documented in this file.
 
 ---
 
-## [0.1.61] - 2026-11-26 Revision 61
+## [0.1.61] - 2026-11-29 Revision 61
 
 ### Added
 
@@ -18,8 +18,8 @@ Notable changes to this project will be documented in this file.
 
 ### Changed
 
-- More accurate time left: correct step counts for Image2Image and hires fix, and from the second run of the same kind on, the time after the last step (long for videos) is included. A model download shows its percentage.
 - Changed Agen Model default to Inkling 2 Mini by Thinking Machines.
+- More accurate time left: correct step counts for Image2Image and hires fix, and from the second run of the same kind on, the time after the last step (long for videos) is included. A model download shows its percentage.
 
 ---
 
