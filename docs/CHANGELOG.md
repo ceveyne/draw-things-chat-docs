@@ -9,6 +9,20 @@ Notable changes to this project will be documented in this file.
 
 ---
 
+## [0.1.62] - 2026-12-10 Revision 62
+
+### Added
+
+- Added support for Qwen4 35B A3B.
+
+### Fixed
+
+- Fixed edit and image-to-image renders of large source images coming out tiny. For a 3667×3024 photo the render size was picked as 384×320 instead of 2048×1664, because the best aspect-ratio match among all candidates, including the smallest sizes, won. The result was a blurry, naively upscaled image and no zoom pass. Candidates near the source size are now preferred; the smallest sizes are only a fallback for very small sources.
+- Fixed the negative prompt of a model's tuned settings never reaching the image server (Qwen Image, Qwen Image 2.1). It was only sent when the caller passed one; it now comes from the effective settings.
+- Fixed settings of a lower layer being thrown away. A custom preset or the recommended settings no longer replace the model family's tuned settings as a whole: every layer overrides only the single parameters it sets, and whatever it leaves out stays in effect.
+
+---
+
 ## [0.1.61] - 2026-11-29 Revision 61
 
 ### Added
